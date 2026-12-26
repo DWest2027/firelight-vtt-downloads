@@ -1,0 +1,11 @@
+{
+  "version": "0.1.2",
+  "notes": "Firelight VTT 0.1.2 Beta: private dice-theme test rolls, unified audio library, remembered sign-in, fullscreen startup and the signed updater.",
+  "pub_date": "2026-12-26T22:11:00Z",
+  "platforms": {
+    "windows-x86_64": {
+      "url": "https://github.com/DWest2027/firelight-vtt-downloads/releases/download/v0.1.2/Firelight.VTT_0.1.2_x64_en-US.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRT2VVWVRhNnZ4cXQ3TEd3RnBNSjk3MGVxTGdLdDk1dDdVOU9TRW9xeHdPLy8yTkd1RHJxNkdtM3pRZVZVMm5id0F0L1lsa0RGZSszczNDbVNsUldPQk9OLzhvalAvY3dVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzIyNTI0CWZpbGU6RmlyZWxpZ2h0IFZUVF8wLjEuMl94NjRfZW4tVVMubXNpCXZlcnNpb246MC4xLjIKSm0yck40YjdDdm5YNHV2K0l6dTF5WkFWTWdjdjBjUWZnL3BYYldjQUFIdytHQnlVRnJqSU5MaE5LajkvYUZEemJJQ3Z1eXRLSzZ5R01ncEtYR2FQQVE9PQo="
+    }
+  }
+}
