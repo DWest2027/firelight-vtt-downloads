@@ -1,11 +1,11 @@
 {
-  "version": "0.1.3",
-  "notes": "Firelight VTT 0.1.3 Beta: updated Windows x64 build.",
-  "pub_date": "2026-12-29T07:51:00Z",
+  "version": "0.1.4",
+  "notes": "Firelight VTT 0.1.4 Beta: new launcher and character sheet improvements.",
+  "pub_date": "2026-12-30T02:33:00Z",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://github.com/DWest2027/firelight-vtt-downloads/releases/download/v0.1.3/Firelight.VTT_0.1.3_x64_en-US.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRT2VVWVRhNnZ4cXVnamE1ckg0bTh5NFBrUUpzdUZIWHNlaytJK3hNSVlmZ0RLa2hJbEFjUHZ6WXN0ZnBuUDhNVFVIUTB5cUtnQkFMQTRxeDBqVGd1b3Q0aTBHejAyV2dBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTMwMDkxCWZpbGU6RmlyZWxpZ2h0IFZUVF8wLjEuM194NjRfZW4tVVMubXNpCXZlcnNpb246MC4xLjMKT1lhWG03dDhsUkUxRG9uWXlDa0NYQmJCWE9xTTJ0cTVyQjFaVnFGR3FkbXNObzR4aUNsS0t5clJpcHBvVVJJK3Q4ZkZSWVBmRjJFempKTWtZalJmQ2c9PQo="
+      "url": "https://github.com/DWest2027/firelight-vtt-downloads/releases/download/v0.1.4/Firelight.VTT_0.1.4_x64_en-US.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRT2VVWVRhNnZ4cWdBME9JT0p5NjJoajVsUlNyOVhodWNiK1FEV1ZESzBLL0tDbDVLZ2p4RWpFL1VWZjRLb3NLV2QwV3AwdVA0Zkx6QUhJSUtpWWpSRGJyWFNxRlliNXdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTk3MTUxCWZpbGU6RmlyZWxpZ2h0IFZUVF8wLjEuNF94NjRfZW4tVVMubXNpCXZlcnNpb246MC4xLjQKR0RETXRGV0ZGTG5ZVUNxSUJIQ3N6Ri92TnZ4ZmJFbC9oVXBGN05LbThNSzJ3Z0liMWNPUDVpSEtjdnVLQmZaUjg2NXNFSWIyR2JPekFHNVdLSGlSQ2c9PQo="
     }
   }
 }
